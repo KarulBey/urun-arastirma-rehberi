@@ -48,7 +48,25 @@ Normal bir şekilde yazman yeterli. Örnekler:
 | Claude Code / masaüstü uygulaması | **Tam mod:** alt ajanlar, Chrome eklentisiyle tarama, araştırmanın otomatik olarak dosyaya kaydedilmesi |
 | Normal Claude sohbeti | **Basit mod:** web araması ile çalışır. Bot korumalı sitelerde sonuçlar sınırlı olabilir. |
 
+## Sürüm ve otomatik güncelleme kontrolü
+Güncel sürüm: **1.1** (`VERSION` dosyasında yazar).
+
+Skill her çalıştığında bu repodaki `VERSION` dosyasını okur ve yüklü sürümle karşılaştırır. Repodaki daha yeniyse sana sorar:
+- **Evet** dersen o çalıştırmada repodaki güncel talimatlarla devam eder.
+- Kalıcı güncelleme için `urun-arastirma-rehberi.skill` dosyasını indirip yeniden yüklemen gerekir. Claude yüklü skill'i kendisi değiştiremez. Yeniden yükleyene kadar skill her çalıştırmada aynı soruyu sorar.
+
+Sürüm kontrolü için repo **herkese açık (public)** kalmalıdır.
+
+### Yeni sürüm yayınlarken (sadece repo sahibi)
+1. `urun-arastirma-rehberi/SKILL.md` içindeki **Sürüm** satırını artır (ör. 1.1 → 1.2).
+2. `VERSION` dosyasına aynı numarayı yaz.
+3. `urun-arastirma-rehberi.skill` paketini yeniden oluştur (klasörün zip'i, uzantısı `.skill`).
+4. Hepsini aynı commit'te gönder.
+
+Üç yer de aynı numarayı göstermezse kontrol yanlış sonuç verir.
+
 ## Dosyalar
+- `VERSION`: güncel sürüm numarası (sürüm kontrolü bunu okur)
 - `urun-arastirma-rehberi/SKILL.md`: ana talimatlar
 - `urun-arastirma-rehberi/references/`: soru listesi, site kataloğu, erişim ve hız kuralları, ajan şablonları, çıktı şablonu, teslim kontrol listeleri
 - `urun-arastirma-rehberi.skill`: yüklemeye hazır paket
