@@ -8,6 +8,23 @@
 
 Sorun yöntem değil, **istek sayısı ve hızdı**. Çözüm, siteyi kandırmak değil, daha az ve daha yavaş istek göndermektir.
 
+## Bütün siteler için temel kural
+Bu kural Aralık 2026'da Akakçe'de yaşanan engelden sonra eklendi: liste sayfasının 6 sayfası aynı anda istendi, site bütün istekleri reddetmeye başladı ve araştırma boyunca açılmadı.
+- **Aynı siteye aynı anda tek istek.** Bir sitenin sayfaları sırayla açılır, aralarında birkaç saniye beklenir. Web okuma aracı (WebFetch) için de geçerlidir, sadece tarayıcı için değil.
+- **Paralellik sadece farklı siteler arasındadır.** Örnek: Akakçe, Hepsiburada ve İncehesap aynı anda okunabilir; Akakçe'nin 1., 2. ve 3. sayfası aynı anda okunamaz.
+- **Engel gelirse** (hata, 403, bot kontrolü) o siteyi bırak, kullanıcıya söyle, diğer sitelerle devam et. Aynı isteği art arda tekrar deneme.
+
+## Otomatik okumaya kapalı siteler (telefonda da çalışan yedek yollar)
+Bazı siteler otomatik okumayı kendi kurallarıyla (robots.txt) yasaklar. Bu aşılmaz, aşılmaya da çalışılmaz. Sırayla şunlar denenir:
+1. Arama motorunda `site:<alan adı> <model adı>` araması; fiyat çoğu zaman arama özetinde görünür (Vatan ve MediaMarkt fiyatları bu yolla bulundu).
+2. Arama sayfası yerine doğrudan ürün sayfasını okumak.
+3. Aynı ürünü açık bir sitede doğrulamak.
+4. Bilgisayarda Chrome eklentisi varsa siteyi tarayıcıyla açmak (telefonda bu imkân yok).
+Sayfadan teyit edilemeyen fiyat tabloda "⚠️ tahmini" yazılır; okunamayan site çıktıda "Yapılamayanlar" bölümüne yazılır.
+
+## İzinler
+Bazı ortamlarda her yeni site için okuma izni sorulur. Kullanıcı o sırada telefonun başında değilse araştırma bekler. Bu yüzden izin gerektiren ilk istekler **soru turu sırasında** yapılır (SKILL.md Bölüm 2).
+
 ## Hassas siteler (Sahibinden ve benzerleri)
 - Sayfalar arasında **en az 8 saniye** bekle.
 - Site başına oturumda **en fazla 30 ilan detayı** aç. Önce liste sayfasında, başlık, fiyat ve konum bilgisiyle eleme yap. Detayına sadece en iyi adaylar için gir.

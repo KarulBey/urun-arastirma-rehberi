@@ -12,8 +12,8 @@ Bu notlar Aralık 2026 deneyimine dayanır, zamanla değişebilir:
 ## Fiyat karşılaştırma (her sıfır ürün araştırmasında ilk durak)
 | Site | Ne için | Erişim |
 |---|---|---|
-| Akakçe (akakce.com) | Mağaza fiyatları + fiyat geçmişi grafiği | web (bazen kısıtlı) |
-| Cimri (cimri.com) | Mağaza fiyatları + fiyat geçmişi | web |
+| Akakçe (akakce.com) | Mağaza fiyatları + fiyat geçmişi grafiği | web, ama **aynı anda birden çok sayfa istenirse engelliyor**; sayfalar sırayla açılmalı. Ürün sayfaları arama özetinde fiyat ve "son 1 ayın en düşük fiyatı" bilgisi veriyor |
+| Cimri (cimri.com) | Mağaza fiyatları + fiyat geçmişi | **kapalı (robots)**: arama özetini kullan |
 | Epey (epey.com) | Teknik özellik karşılaştırma + fiyat geçmişi | 403: arama özetini kullan |
 
 ## Genel pazar yerleri ve mağazalar (sıfır)
@@ -21,6 +21,14 @@ Trendyol · Hepsiburada · Amazon.com.tr · N11 · Pazarama · ÇiçekSepeti (ba
 
 ## Elektronik (sıfır)
 MediaMarkt · Teknosa (403 olabilir) · Vatan Bilgisayar · İtopya · Incehesap · Gaming.gen.tr · markaların resmi mağazaları (Apple, Samsung, Monster, Casper, Lenovo, Asus...)
+
+**Erişim notları (Aralık 2026):**
+- **Hepsiburada** arama sayfası: web, okunuyor (satıcı adı listede görünmüyor).
+- **İncehesap** arama sayfası: web, okunuyor.
+- **Vatan** arama sayfası: kapalı (robots); ürün sayfası okunuyor, fiyat arama özetinde de görünüyor.
+- **MediaMarkt** ürün sayfası: otomatik okumada hata verdi; fiyat ve garanti bilgisi arama özetinde görünüyor.
+- **Amazon.com.tr**: kapalı (robots); arama özetini kullan.
+- **İtopya** arama sayfası: hata verdi.
 
 ## Giyim & ayakkabı
 Trendyol · Hepsiburada · Boyner · LC Waikiki · Koton · DeFacto · Mavi · Penti (çorap ve iç giyim) · Flo · Instreet · Sneaks Up · Superstep · markaların resmi siteleri (Nike, Adidas...)

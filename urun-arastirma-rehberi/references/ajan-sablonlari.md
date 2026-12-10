@@ -33,6 +33,8 @@ Kurallar:
 - Sadece liste/arama sayfalarını oku. Tüm sayfaları gez, sayfalama dahil.
 - Çıtayı geçmeyen ya da bandın dışındaki ürünü listeye alma.
 - Bot kontrolü, giriş isteği ya da 403 görürsen hemen dur ve bunu bildir. Atlatmaya çalışma.
+- Sayfaları sırayla aç (aynı siteye aynı anda tek istek), aralarında birkaç saniye bekle.
+- Sayfa okuma aracın çalışmıyorsa ya da arama sadece başlık döndürüyorsa bunu ilk satırda bildir; değerleri kendi bilginden doldurma, ⚠️ ile işaretle.
 Dönüş formatı:
 | Başlık | Fiyat | Link | Ana özellikler (kısa) | Konum/Satıcı |
 Son satır: "Taranan: N · Elenen: M (X çıta altı, Y bant dışı, Z diğer)" + varsa erişim sorunu.
