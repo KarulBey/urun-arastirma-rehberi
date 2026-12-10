@@ -49,7 +49,7 @@ Normal bir şekilde yazman yeterli. Örnekler:
 | Normal Claude sohbeti | **Basit mod:** web araması ile çalışır. Bot korumalı sitelerde sonuçlar sınırlı olabilir. |
 
 ## Sürüm ve otomatik güncelleme kontrolü
-Güncel sürüm: **1.2** (`VERSION` dosyasında yazar).
+Güncel sürüm: **1.3** (`VERSION` dosyasında yazar).
 
 Skill her çalıştığında bu repodaki `VERSION` dosyasını okur ve yüklü sürümle karşılaştırır. Repodaki daha yeniyse sana sorar:
 - **Evet** dersen ve ortamda kabuk/ağ erişimi varsa (ör. Claude Code), güncel dosyaları indirip o çalıştırmada onlarla devam eder.
@@ -76,3 +76,6 @@ Sürüm kontrolü için repo **herkese açık (public)** kalmalıdır.
 - Repo sahibi herhangi bir sohbette "skill'i düzelt / güncelle" dediğinde Claude repoya yazmayı dener (gerekirse onay kartı çıkar), sürümü üç yerde artırır ve yayınlar. Diğer kullanıcılar bir sonraki çalıştırmada "yeni sürüm var" uyarısını görür.
 - Repoya yazılamayan bir sohbetteyse düzeltme hafızaya "bekleyen düzeltme" olarak not edilir ve repoya yazılabilen ilk sohbette uygulanır.
 - Repo sahibi dışındakilerin düzeltme istekleri repoya yazılmaz; sahibine iletilecek öneri metni verilir.
+
+## Güncelleme kurulumu (1.3 ile)
+Yeni sürüm varsa skill sorar: "Güncel sürümü senin için hazırlayayım mı?" Evet dersen Claude paketi sohbete gönderir; dosya kartından "skill olarak kaydet" (varsa) ya da indirip Ayarlar → Skills'ten yükleyerek tek adımda kurarsın. Claude yüklü skill'i kendi başına değiştiremez; son onay her zaman kullanıcıdadır.
