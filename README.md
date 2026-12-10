@@ -52,7 +52,8 @@ Normal bir şekilde yazman yeterli. Örnekler:
 Güncel sürüm: **1.1** (`VERSION` dosyasında yazar).
 
 Skill her çalıştığında bu repodaki `VERSION` dosyasını okur ve yüklü sürümle karşılaştırır. Repodaki daha yeniyse sana sorar:
-- **Evet** dersen o çalıştırmada repodaki güncel talimatlarla devam eder.
+- **Evet** dersen ve ortamda kabuk/ağ erişimi varsa (ör. Claude Code), güncel dosyaları indirip o çalıştırmada onlarla devam eder.
+- Telefonda ve normal sohbette dosyalar birebir indirilemez; skill bunu söyler, yüklü sürümle devam eder ve indirme linkini verir.
 - Kalıcı güncelleme için `urun-arastirma-rehberi.skill` dosyasını indirip yeniden yüklemen gerekir. Claude yüklü skill'i kendisi değiştiremez. Yeniden yükleyene kadar skill her çalıştırmada aynı soruyu sorar.
 
 Sürüm kontrolü için repo **herkese açık (public)** kalmalıdır.
