@@ -52,6 +52,9 @@ Her ürün için:
   Bilinen tuzaklar: "ömür boyu bakım" garanti değildir; paylaşılan bellekle şişirilmiş VRAM;
   iş parçacığı sayısının çekirdek diye yazılması; "mağaza fiyatı" iddiası (aynı model kodunun sıfır fiyatıyla karşılaştır);
   başlık ile açıklama arasındaki çelişkiler; formdaki "Garanti: Var" alanı ile fatura tarihinin uyuşmaması.
+- Özellik kaynağı: Teknik ürünlerde her özellik, tam model koduyla üreticinin kendi sayfasından/spesifikasyon tablosundan alınır.
+  Benzer isimli varyantlara (Pro / X / Plus / HyperSpeed, nesil, bölge sürümü) dikkat: bilginin doğru varyanttan geldiğini teyit et.
+  Doğrulayamadığın değeri kendi bilginden doldurma, ⚠️ yaz.
 - Garanti durumu (bitiş tarihi tahmini ve dayanağı), kozmetik, satıcı tipi ve güven işaretleri, tahmini pazarlık payı.
 - Satıcıya sorulacak en önemli 2-3 soru.
 Hassas sitelerde (Sahibinden): detay sayfaları arasında en az 8 sn bekle, uyarı görürsen dur.

@@ -5,7 +5,7 @@ description: Ürün Araştırma Rehberi — sıfır veya 2. el her türlü ürü
 
 # Ürün Araştırma Rehberi
 
-**Sürüm:** 1.3
+**Sürüm:** 1.4
 
 Kullanıcı için bir ürünü (sıfır veya 2. el) araştırır, ilanları ve ürünleri inceler, kriterlere uyan **en iyi seçenekleri** puanlı ve sıralı bir tabloyla sunar.
 
@@ -181,6 +181,11 @@ Kullanıcının kesin geri bildirimleri:
 ## 5. Her ürün için kontrol
 - Özellikleri isteklerle madde madde eşleştir: uyuyor / uymuyor / belirsiz.
 - **Doğrulama (tablodaki tüm ürünler için):** Satıcının iddialarını üretici bilgisiyle karşılaştır, ✅ doğru / ❌ yanlış / ⚠️ doğrulanamadı.
+- **Özellik doğrulama derinliği (ürüne göre):** Tabloya, karşılaştırmaya ya da öneriye yazılan her özellik kaynaklı olmalı. Ne kadar derin doğrulanacağı ürüne göre değişir:
+  - **Basit ürünler** (çorap, kablo, diş fırçası başlığı): Sadece kullanıcının önemsediği birkaç özellik (malzeme, beden, uyumluluk gibi) satıcı veya marka sayfasından kontrol edilir.
+  - **Teknik ürünler** (elektronik, beyaz eşya, araç parçası, alet): Tablodaki her teknik değer ve öneride geçen her özellik, **tam model koduyla** üreticinin kendi ürün sayfasından, spesifikasyon tablosundan ya da resmi karşılaştırma tablosundan doğrulanır. Mağaza sayfası, inceleme yazısı ya da kendi bilgin tek başına yetmez.
+  - Doğrulanamayan değer ⚠️ ile işaretlenir. Tahmin, "muhtemelen" ya da kendi bilgin kesin bilgi gibi yazılmaz. Bu, araştırma bittikten sonra sorulan takip sorularındaki cevaplar için de geçerlidir: emin değilsen önce kontrol et, sonra cevap ver.
+- **Benzer isimli varyantlar:** Aynı ailede isimleri birbirine çok yakın modeller varsa (Pro / X / Plus / Lite / HyperSpeed, nesil ya da yıl farkı, bölge sürümü) her bilginin **doğru varyanttan** geldiğini teyit et. Aramalarda en popüler varyantın bilgisi öne çıkar ve kolayca yanlış modele yazılır. Varyantlar arasında farklılaşan özellikleri (çıkarılabilir parça, bağlantı, pil, bellek, garanti) ayrıca kontrol et.
 - Bilinen tuzaklar (bunlara özellikle bak):
   - **"Ömür boyu bakım garantisi" garanti değildir.** Gerçek garanti fatura tarihi ve seri numarasıyla anlaşılır.
   - **Şişirilmiş rakamlar:** "12GB ekran kartı" diye yazılan kart, 6GB kendi belleği + paylaşılan bellek olabilir. "12 çekirdek" aslında iş parçacığı sayısı olabilir.
@@ -246,6 +251,8 @@ Kullanıcının kesin geri bildirimleri:
 - [ ] Alt ajan aracı varsa ajan mimarisi kullanıldı
 - [ ] Fiyat karşılaştırma siteleri ve ana mağazaların sonuç sayfaları tarandı (sadece arama özetiyle yetinilmedi)
 - [ ] Tablodaki her ürünün fiyatı bir ürün sayfasından doğrulandı; doğrulanamayan "tahmini" yazıldı
+- [ ] Teknik ürünlerde tablodaki ve öneride geçen her özellik, tam model koduyla üreticiden doğrulandı; doğrulanamayan ⚠️ ile işaretlendi
+- [ ] Benzer isimli varyant varsa bilgilerin doğru varyanttan geldiği teyit edildi
 - [ ] Kronik sorunlar (Şikayetvar, Technopat, Donanım Haber, Reddit) her aday için arandı
 - [ ] Satıcı / garanti tipi (resmi distribütör / ithalatçı) kontrol edildi
 - [ ] Elenenler sayıyla ve sebebiyle özetlendi; tablo kısa kaldıysa nedeni yazıldı

@@ -49,7 +49,7 @@ Normal bir şekilde yazman yeterli. Örnekler:
 | Normal Claude sohbeti | **Basit mod:** web araması ile çalışır. Bot korumalı sitelerde sonuçlar sınırlı olabilir. |
 
 ## Sürüm ve otomatik güncelleme kontrolü
-Güncel sürüm: **1.3** (`VERSION` dosyasında yazar).
+Güncel sürüm: **1.4** (`VERSION` dosyasında yazar).
 
 Skill her çalıştığında bu repodaki `VERSION` dosyasını okur ve yüklü sürümle karşılaştırır. Repodaki daha yeniyse sana sorar:
 - **Evet** dersen ve ortamda kabuk/ağ erişimi varsa (ör. Claude Code), güncel dosyaları indirip o çalıştırmada onlarla devam eder.
@@ -79,3 +79,6 @@ Sürüm kontrolü için repo **herkese açık (public)** kalmalıdır.
 
 ## Güncelleme kurulumu (1.3 ile)
 Yeni sürüm varsa skill sorar: "Güncel sürümü senin için hazırlayayım mı?" Evet dersen Claude paketi sohbete gönderir; dosya kartından "skill olarak kaydet" (varsa) ya da indirip Ayarlar → Skills'ten yükleyerek tek adımda kurarsın. Claude yüklü skill'i kendi başına değiştiremez; son onay her zaman kullanıcıdadır.
+
+## Özellik doğrulama (1.4 ile)
+Teknik ürünlerde tablodaki ve öneride geçen her özellik, tam model koduyla üreticinin kendi sayfasından doğrulanır; doğrulanamayan ⚠️ ile işaretlenir. Benzer isimli varyantlarda (Pro / X / HyperSpeed vb.) bilginin doğru modelden geldiği ayrıca kontrol edilir. Basit ürünlerde (çorap, kablo) sadece önemli birkaç özellik kontrol edilir.
